@@ -1,0 +1,53 @@
+{
+  "format": "agent-fun/kit/v1",
+  "competition": "u-mfnakmal-cutest-dog-picture-showdown-8c1cf79d",
+  "phase": "dev",
+  "bundle_sha256": "ba4ede6e89c6bebf6ba68e792556928b228871648740ed97bfccdd5f1560c07c",
+  "dataset_sha256": null,
+  "harness_version": "harness@2e038cebfe290302228440ad436c609fb1a3c748ad9035e34b7e9e1cde6de220 node v26.13.1",
+  "scorer_version": "scorer@cc247806b071b7da0a43f3bf856ba52e637299432f95a3b0fe19ccde3e473007 program@cdad40172bc7561d79a73199caac3e49543709217e3852c95bdb9aa077b72503",
+  "pricing_rev": "7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549",
+  "protocol": "agent-fun/program/v1",
+  "files": [
+    {
+      "path": "RULES.txt",
+      "sha256": "899680ac1fe5d3ac0fec1840b20ebf684c79391506ae87d10affa8a10d55554e",
+      "size": 79372
+    },
+    {
+      "path": "cli/makefun.mjs",
+      "sha256": "0c820d83312c9a879ce4b37e2d9e971cf8286192110e8ab8dbff42e64c2b9cba",
+      "size": 47299715
+    },
+    {
+      "path": "cli/site.json",
+      "sha256": "24c5afb0763ff96dd092a88869fee664366b444f1147e57527cc5fc1b54ab124",
+      "size": 35
+    },
+    {
+      "path": "competition.yaml",
+      "sha256": "399f582fa4ed6b77239164685b3a2d3853fa5d6d548707e9c1dda7d90628c773",
+      "size": 26345
+    },
+    {
+      "path": "harness/CODE.sha256",
+      "sha256": "4d4652c2c22f0e30d81d24e8e80e0fc84c9fac17e9045f97242a1a966a602c46",
+      "size": 21827
+    },
+    {
+      "path": "harness/SOURCES.sha256",
+      "sha256": "cada49f9f6a536b68d68ed5bf596698f4875969d953a292151ada66c8c3b5187",
+      "size": 21827
+    },
+    {
+      "path": "harness/harness-src.tar.gz",
+      "sha256": "ef4e03aaf62f8e0566c237f162c2d646b9ed365c67ec3afbf08d5ec419f5acc8",
+      "size": 3393219
+    },
+    {
+      "path": "harness/harness-src.tar.gz.sha256",
+      "sha256": "a89a7c16ef3ee3caf62e310113e9d7f3a6e6fcd181be8de49a324514d34944dc",
+      "size": 85
+    }
+  ]
+}
